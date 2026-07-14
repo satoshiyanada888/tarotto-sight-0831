@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="ja">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#111116" />
+    <title>tarotto — one oracle</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Noto+Serif+JP:wght@400;500;600&display=swap" rel="stylesheet" />
+  </head>
+  <body>
+    <main class="app-shell">
+      <header class="site-header"><a href="#" class="brand">tarotto</a><span>ONE ORACLE</span></header>
+      <section class="intro" id="intro">
+        <p class="eyebrow">A QUIET MOMENT FOR YOURSELF</p>
+        <h1>迷いが少しだけ<br />軽くなる。</h1>
+        <p class="lead">いま心にあることを、ひとつだけ。</p>
+        <label class="question-wrap" for="question">
+          <span>QUESTION <i>optional</i></span>
+          <textarea id="question" rows="2" maxlength="100" placeholder="たとえば、今日大切にしたいことは？"></textarea>
+        </label>
+        <button class="draw-button" id="draw" type="button"><span>カードを引く</span><b>→</b></button>
+      </section>
+
+      <section class="result" id="result" aria-live="polite" hidden>
+        <button class="back" id="back" type="button">←&nbsp; もう一度引く</button>
+        <p class="eyebrow">YOUR CARD</p>
+        <div class="card-layout">
+          <div class="tarot-card" id="card-art" aria-label="引いたタロットカード"></div>
+          <div class="reading">
+            <p class="orientation" id="orientation"></p>
+            <h2 id="card-name"></h2>
+            <p class="english" id="card-english"></p>
+            <div class="meaning"><span>基本の意味</span><p id="meaning"></p></div>
+            <p class="note" id="note"></p>
+          </div>
+        </div>
+      </section>
+      <footer>78 CARDS · MAJOR &amp; MINOR ARCANA</footer>
+    </main>
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>
